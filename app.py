@@ -101,6 +101,8 @@ h1, h2, h3,
 [data-testid="stMetricLabel"],
 [data-testid="stMetricValue"] {
     font-family: 'Anta', sans-serif !important;
+    color: #293B35 !important;
+
     
 }
 [data-baseweb="tab"] {
