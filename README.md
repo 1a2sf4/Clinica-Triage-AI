@@ -47,3 +47,5 @@ cd Clinica-Triage-AI
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
+##You can test the batch upload feature directly using the included sample_patients.csv file.
