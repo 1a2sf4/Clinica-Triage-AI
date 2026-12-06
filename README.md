@@ -42,10 +42,11 @@ In low-resource medical settings, early physiological deterioration—such as **
 
 ## How to Run Locally
 ```bash
-git clone https://github.com
+git clone https://github.com/1a2sf4/Clinica-Triage-AI.git
 cd Clinica-Triage-AI
 pip install -r requirements.txt
 streamlit run app.py
+
 ```
 
 You can test the batch upload feature directly using the included sample_patients.csv file.
