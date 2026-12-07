@@ -39,6 +39,8 @@ In low-resource medical settings, early physiological deterioration—such as **
 - **Limitations:** Evaluated on reproducible synthetic physiological cohorts (`seed = 42`) rather than prospective hospital EHR data. Excludes pediatric and obstetric reference ranges. Strictly intended as a clinical decision-support aid, not an autonomous diagnostic device.
 
 ---
+## AI Tools Disclosure
+An AI assistant (Google Gemini) was used solely for brainstorming layout structure, CSS styling tips, and editing English documentation; all clinical scoring logic, medical criteria, visual design decisions, and final code implementation were created and verified by the author.
 
 ## How to Run Locally
 ```bash
